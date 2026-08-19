@@ -1,0 +1,11 @@
+# Kredensial & log (jangan di-commit)
+akun.txt
+log.txt
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Data internal aplikasi lain (jangan di-commit)
+.freebuff/

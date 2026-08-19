@@ -1,0 +1,6 @@
+# Format: email|password  (satu akun per baris)
+# Baris yang diawali '#' atau baris kosong akan diabaikan.
+# Ganti isi di bawah ini dengan akun kamu, lalu simpan.
+
+# contoh@gmail.com|password123
+# user2@gmail.com|rahasia456
